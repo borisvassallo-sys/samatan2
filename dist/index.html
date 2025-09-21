@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>ND de la Garde – AR</title>
+
+  <!-- PWA -->
+  <link rel="manifest" href="/assets/manifest-DYpRkuiW.webmanifest" />
+  <meta name="theme-color" content="#111111" />
+  <!-- iOS PWA -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="apple-touch-icon" href="/assets/icon-192-CYGNtJ9d.png" />
+  <link rel="apple-touch-icon" sizes="512x512" href="/assets/icon-512-DzStfMMW.png" />
+
+  <script type="module" crossorigin src="/assets/index-BV6ec27i.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-Dr0tCf5d.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">ND de la Garde – AR</div>
+    <div class="actions">
+      <button id="installBtn" hidden>Installer</button>
+      <button id="switchCamBtn" disabled>Caméra avant</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Vidéo caméra (plein écran) -->
+    <video id="camera" playsinline autoplay muted></video>
+
+    <!-- HUD / Overlays -->
+    <div id="hud">
+      <div class="card metrics">
+        <div><strong>Distance :</strong> <span id="distance">—</span></div>
+        <div><strong>Cap appareil :</strong> <span id="heading">—</span>°</div>
+      </div>
+
+      <!-- Cible Notre-Dame -->
+      <div id="targetContainer" aria-hidden="true">
+        <div id="targetDot" title="Notre-Dame de la Garde"></div>
+        <div id="targetLabel">
+          <div id="title">Notre-Dame de la Garde</div>
+          <div id="subtitle">—</div>
+        </div>
+      </div>
+
+      <!-- Bouton démarrage (permissions) -->
+      <button id="startBtn" class="cta">Démarrer (caméra + boussole + GPS)</button>
+
+      <!-- Aide erreurs -->
+      <div id="err" role="alert" class="err" hidden></div>
+    </div>
+  </main>
+
+</body>
+</html>
